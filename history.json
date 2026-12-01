@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-05 15:57",
-    "kind": "short",
-    "category": "akhlaq",
-    "title": "The One Word Islam Says You Must Control"
-  },
-  {
     "date": "2026-07-05 20:45",
     "kind": "long",
     "category": "Inspiring stories of the righteous predecessors (the Salaf)",
@@ -3494,5 +3488,12 @@
     "kind": "short",
     "category": "story",
     "title": "He Couldn't Pay His Debt… What The Shopkeeper Did Next 🤲"
+  },
+  {
+    "date": "2026-12-01 20:04",
+    "ts_utc": "2026-12-01T19:04:40.399974+00:00",
+    "kind": "short",
+    "category": "pov",
+    "title": "POV: Eid Morning 🎉"
   }
 ]
