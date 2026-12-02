@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-05 20:45",
-    "kind": "long",
-    "category": "Inspiring stories of the righteous predecessors (the Salaf)",
-    "title": "10 Inspiring Stories of the Righteous Salaf"
-  },
-  {
     "date": "2026-07-06 14:06",
     "kind": "short",
     "category": "dua",
@@ -3495,5 +3489,12 @@
     "kind": "short",
     "category": "pov",
     "title": "POV: Eid Morning 🎉"
+  },
+  {
+    "date": "2026-12-02 13:39",
+    "ts_utc": "2026-12-02T12:39:57.425801+00:00",
+    "kind": "short",
+    "category": "story",
+    "title": "One Angry Comment Almost Ended Their Friendship… 📱"
   }
 ]
