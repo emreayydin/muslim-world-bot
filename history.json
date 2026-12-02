@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-06 14:06",
-    "kind": "short",
-    "category": "dua",
-    "title": "The Dua That Asks Allah to Purify Your Heart"
-  },
-  {
     "date": "2026-07-06 21:18",
     "kind": "short",
     "category": "prophet_story",
@@ -3496,5 +3490,12 @@
     "kind": "short",
     "category": "story",
     "title": "One Angry Comment Almost Ended Their Friendship… 📱"
+  },
+  {
+    "date": "2026-12-02 19:58",
+    "ts_utc": "2026-12-02T18:58:50.519886+00:00",
+    "kind": "short",
+    "category": "pov",
+    "title": "POV: Friday in a Small Town Masjid 🕌"
   }
 ]
