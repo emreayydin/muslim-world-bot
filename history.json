@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-06 21:18",
-    "kind": "short",
-    "category": "prophet_story",
-    "title": "Yunus Was Alone in Darkness — Then This Happened"
-  },
-  {
     "date": "2026-07-07 10:36",
     "ts_utc": "2026-07-07T10:36:03.517908+00:00",
     "kind": "short",
@@ -3497,5 +3491,12 @@
     "kind": "short",
     "category": "pov",
     "title": "POV: Friday in a Small Town Masjid 🕌"
+  },
+  {
+    "date": "2026-12-07 18:59",
+    "ts_utc": "2026-12-07T17:59:14.593808+00:00",
+    "kind": "short",
+    "category": "story",
+    "title": "He Thanked The School Cleaner Every Day… Years Later 🧹"
   }
 ]
