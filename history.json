@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-07 10:36",
-    "ts_utc": "2026-07-07T10:36:03.517908+00:00",
-    "kind": "short",
-    "category": "quran",
-    "title": "Allah Knows What No One Else Can See"
-  },
-  {
     "date": "2026-07-07 19:18",
     "ts_utc": "2026-07-07T19:18:08.725290+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "story",
     "title": "He Thanked The School Cleaner Every Day… Years Later 🧹"
+  },
+  {
+    "date": "2026-12-09 23:51",
+    "ts_utc": "2026-12-09T22:51:55.152273+00:00",
+    "kind": "short",
+    "category": "roblox",
+    "title": "Everyone In My Town Sleeps Through Fajr… Except Me ⏰"
   }
 ]
