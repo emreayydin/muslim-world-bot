@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-07 19:18",
-    "ts_utc": "2026-07-07T19:18:08.725290+00:00",
-    "kind": "short",
-    "category": "dua",
-    "title": "The Dua That Keeps Your Faith Firm Forever"
-  },
-  {
     "date": "2026-07-07 22:06",
     "ts_utc": "2026-07-07T22:06:45.937312+00:00",
     "kind": "long",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "roblox",
     "title": "Everyone In My Town Sleeps Through Fajr… Except Me ⏰"
+  },
+  {
+    "date": "2026-12-10 04:39",
+    "ts_utc": "2026-12-10T03:39:32.938882+00:00",
+    "kind": "short",
+    "category": "roblox",
+    "title": "In This Town Everybody Is Too Busy To Pray… Except Me 🕌"
   }
 ]
