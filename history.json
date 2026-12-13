@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-08 21:51",
-    "ts_utc": "2026-07-08T21:51:42.061439+00:00",
-    "kind": "short",
-    "category": "dua",
-    "title": "The Dua for a Blessed and Grateful Heart"
-  },
-  {
     "date": "2026-07-09 10:35",
     "ts_utc": "2026-07-09T10:35:31.534920+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "roblox",
     "title": "In This Town Everybody Keeps Their Coins… Except Me 🪙"
+  },
+  {
+    "date": "2026-12-13 12:56",
+    "ts_utc": "2026-12-13T11:56:20.931815+00:00",
+    "kind": "short",
+    "category": "story",
+    "title": "Everyone Wanted A Son… Her Father Said This Instead 👧"
   }
 ]
