@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-09 18:28",
-    "ts_utc": "2026-07-09T18:28:54.269591+00:00",
-    "kind": "short",
-    "category": "quran",
-    "title": "Allah Is Closer to You Than You Think"
-  },
-  {
     "date": "2026-07-09 22:18",
     "ts_utc": "2026-07-09T22:18:07.654643+00:00",
     "kind": "long",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "story",
     "title": "He Was Ashamed Of His Delivery Job… Then His Son Said This 🛵"
+  },
+  {
+    "date": "2026-12-14 12:55",
+    "ts_utc": "2026-12-14T11:55:31.260668+00:00",
+    "kind": "short",
+    "category": "story",
+    "title": "Nobody Gave The Old Man A Seat… Until One Boy Stood Up 🚌"
   }
 ]
