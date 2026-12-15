@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-09 22:18",
-    "ts_utc": "2026-07-09T22:18:07.654643+00:00",
-    "kind": "long",
-    "category": "Inspiring stories of the righteous predecessors (the Salaf)",
-    "title": "10 Virtues the Salaf Lived By — And We Can Too"
-  },
-  {
     "date": "2026-07-10 11:24",
     "ts_utc": "2026-07-10T11:24:25.931309+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "story",
     "title": "Nobody Gave The Old Man A Seat… Until One Boy Stood Up 🚌"
+  },
+  {
+    "date": "2026-12-15 12:32",
+    "ts_utc": "2026-12-15T11:32:27.929707+00:00",
+    "kind": "short",
+    "category": "dialogue",
+    "title": "The Last Light"
   }
 ]
