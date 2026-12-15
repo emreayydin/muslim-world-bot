@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-10 11:24",
-    "ts_utc": "2026-07-10T11:24:25.931309+00:00",
-    "kind": "short",
-    "category": "prophet_story",
-    "title": "Ibrahim Left His Family in the Desert — Then Watch"
-  },
-  {
     "date": "2026-07-10 18:10",
     "ts_utc": "2026-07-10T18:10:27.297886+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "dialogue",
     "title": "The Last Light"
+  },
+  {
+    "date": "2026-12-15 20:06",
+    "ts_utc": "2026-12-15T19:06:11.462305+00:00",
+    "kind": "short",
+    "category": "dialogue",
+    "title": "The Empty Envelope"
   }
 ]
