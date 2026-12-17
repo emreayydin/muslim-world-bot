@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-10 23:18",
-    "ts_utc": "2026-07-10T23:18:58.785645+00:00",
-    "kind": "short",
-    "category": "quran",
-    "title": "The Verse That Redefines Every Hardship You Face"
-  },
-  {
     "date": "2026-07-11 07:23",
     "ts_utc": "2026-07-11T07:23:14.496976+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "dialogue",
     "title": "The Shoes Outside"
+  },
+  {
+    "date": "2026-12-17 23:53",
+    "ts_utc": "2026-12-17T22:53:23.312750+00:00",
+    "kind": "short",
+    "category": "dialogue",
+    "title": "The Last Date"
   }
 ]
