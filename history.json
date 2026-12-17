@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-10 18:10",
-    "ts_utc": "2026-07-10T18:10:27.297886+00:00",
-    "kind": "short",
-    "category": "did_you_know",
-    "title": "The Muslim Scholar Who Mapped the World 900 Years Ago"
-  },
-  {
     "date": "2026-07-10 23:18",
     "ts_utc": "2026-07-10T23:18:58.785645+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "dialogue",
     "title": "The Empty Envelope"
+  },
+  {
+    "date": "2026-12-17 06:28",
+    "ts_utc": "2026-12-17T05:28:46.527639+00:00",
+    "kind": "short",
+    "category": "dialogue",
+    "title": "The Shoes Outside"
   }
 ]
