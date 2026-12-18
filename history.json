@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-11 11:34",
-    "ts_utc": "2026-07-11T11:34:35.298039+00:00",
-    "kind": "short",
-    "category": "akhlaq",
-    "title": "The Islamic Secret to Being Truly Generous"
-  },
-  {
     "date": "2026-07-11 15:35",
     "ts_utc": "2026-07-11T15:35:24.815423+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "dialogue",
     "title": "The Bread List"
+  },
+  {
+    "date": "2026-12-18 18:32",
+    "ts_utc": "2026-12-18T17:32:52.534937+00:00",
+    "kind": "short",
+    "category": "dialogue",
+    "title": "Three Tries"
   }
 ]
