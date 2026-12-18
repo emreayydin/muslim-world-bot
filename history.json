@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-11 07:23",
-    "ts_utc": "2026-07-11T07:23:14.496976+00:00",
-    "kind": "short",
-    "category": "dua",
-    "title": "The Dua That Protects You Every Single Morning"
-  },
-  {
     "date": "2026-07-11 11:34",
     "ts_utc": "2026-07-11T11:34:35.298039+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "dialogue",
     "title": "The Last Date"
+  },
+  {
+    "date": "2026-12-18 12:30",
+    "ts_utc": "2026-12-18T11:30:17.696350+00:00",
+    "kind": "short",
+    "category": "dialogue",
+    "title": "The Bread List"
   }
 ]
