@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-11 15:35",
-    "ts_utc": "2026-07-11T15:35:24.815423+00:00",
-    "kind": "short",
-    "category": "prophet_story",
-    "title": "Musa Fled With Nothing — Then Allah Spoke"
-  },
-  {
     "date": "2026-07-11 18:40",
     "ts_utc": "2026-07-11T18:40:49.467598+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "dialogue",
     "title": "Three Tries"
+  },
+  {
+    "date": "2026-12-20 00:25",
+    "ts_utc": "2026-12-19T23:25:39.398673+00:00",
+    "kind": "short",
+    "category": "dialogue",
+    "title": "The Umbrella Stand"
   }
 ]
