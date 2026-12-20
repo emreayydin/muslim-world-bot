@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-11 22:34",
-    "ts_utc": "2026-07-11T22:34:01.479606+00:00",
-    "kind": "short",
-    "category": "did_you_know",
-    "title": "The World's First University Was Built by a Muslim Woman"
-  },
-  {
     "date": "2026-07-12 07:52",
     "ts_utc": "2026-07-12T07:52:10.237210+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "dialogue",
     "title": "One More Place"
+  },
+  {
+    "date": "2026-12-21 12:30",
+    "ts_utc": "2026-12-21T11:30:00+00:00",
+    "kind": "short",
+    "category": "roblox",
+    "title": "In This Desert, Water Was Worth More Than Gold 💧"
   }
 ]
