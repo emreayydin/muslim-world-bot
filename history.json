@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-12 07:52",
-    "ts_utc": "2026-07-12T07:52:10.237210+00:00",
-    "kind": "short",
-    "category": "hadith",
-    "title": "Allah Laughs at Two People You Would Never Expect"
-  },
-  {
     "date": "2026-07-12 11:45",
     "ts_utc": "2026-07-12T11:45:59.258179+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "roblox",
     "title": "In This Desert, Water Was Worth More Than Gold 💧"
+  },
+  {
+    "date": "2026-12-22 18:30",
+    "ts_utc": "2026-12-22T17:30:00+00:00",
+    "kind": "short",
+    "category": "roblox",
+    "title": "In This Town, Every Scale Lies ⚖️"
   }
 ]
