@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-12 11:45",
-    "ts_utc": "2026-07-12T11:45:59.258179+00:00",
-    "kind": "short",
-    "category": "dua",
-    "title": "The Dua That Lights Your Way When You Feel Lost"
-  },
-  {
     "date": "2026-07-12 15:40",
     "ts_utc": "2026-07-12T15:40:47.687661+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "roblox",
     "title": "In This Town, Every Scale Lies ⚖️"
+  },
+  {
+    "date": "2026-12-24 18:30",
+    "ts_utc": "2026-12-24T17:30:00+00:00",
+    "kind": "short",
+    "category": "roblox",
+    "title": "In This Town, Everybody Eats Alone… Except Us 🥣"
   }
 ]
