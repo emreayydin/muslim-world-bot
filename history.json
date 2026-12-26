@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-12 19:59",
-    "ts_utc": "2026-07-12T19:59:20.562952+00:00",
-    "kind": "short",
-    "category": "prophet_story",
-    "title": "Yusuf Was Thrown Into a Well — Then This Unfolded"
-  },
-  {
     "date": "2026-07-12 20:19",
     "ts_utc": "2026-07-12T20:19:25.718813+00:00",
     "kind": "long",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "roblox",
     "title": "In This Town, Everybody Has an Enemy… Except Me 🍞"
+  },
+  {
+    "date": "2026-12-26 12:31",
+    "ts_utc": "2026-12-26T11:31:05.939446+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "Why Every Loaf of Free Bread Came Back"
   }
 ]
