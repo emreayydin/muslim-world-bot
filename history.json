@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-12 20:19",
-    "ts_utc": "2026-07-12T20:19:25.718813+00:00",
-    "kind": "long",
-    "category": "The Companions of the Prophet (the Sahaba)",
-    "title": "10 Things You Should Know About the Sahaba"
-  },
-  {
     "date": "2026-07-13 11:44",
     "ts_utc": "2026-07-13T11:44:09.187140+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "Why Every Loaf of Free Bread Came Back"
+  },
+  {
+    "date": "2026-12-26 18:30",
+    "ts_utc": "2026-12-26T17:30:33.289383+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "In This Town, Everybody Talks About Everybody… Except Me 🤐"
   }
 ]
