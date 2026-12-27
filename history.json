@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-13 11:44",
-    "ts_utc": "2026-07-13T11:44:09.187140+00:00",
-    "kind": "short",
-    "category": "hadith",
-    "title": "The Deed That Keeps Rewarding You After Death"
-  },
-  {
     "date": "2026-07-13 18:21",
     "ts_utc": "2026-07-13T18:21:20.124727+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "In This Town, Everybody Talks About Everybody… Except Me 🤐"
+  },
+  {
+    "date": "2026-12-27 12:30",
+    "ts_utc": "2026-12-27T11:30:28.699639+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "He Called Me a Thief. I Knew Exactly What to Say."
   }
 ]
