@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-14 07:26",
-    "ts_utc": "2026-07-14T07:26:08.396920+00:00",
-    "kind": "short",
-    "category": "did_you_know",
-    "title": "The Muslim Doctor Who Shaped All of Modern Medicine"
-  },
-  {
     "date": "2026-07-14 12:23",
     "ts_utc": "2026-07-14T12:23:53.062892+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "In This Town, Everybody Raced Home… Except Me 🏁"
+  },
+  {
+    "date": "2026-12-28 18:30",
+    "ts_utc": "2026-12-28T17:30:55.326103+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "The Coin My Mother Would Never Spend"
   }
 ]
