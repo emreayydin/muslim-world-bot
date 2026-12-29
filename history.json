@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-08-05 19:15",
-    "ts_utc": "2026-08-05T19:15:54.043709+00:00",
-    "kind": "short",
-    "category": "hadith",
-    "title": "Allah Fills the Gaps Between Your Good Deeds"
-  },
-  {
     "date": "2026-08-05 22:50",
     "ts_utc": "2026-08-05T22:50:20.603588+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "My Mother Asked Me Three Times Before Breakfast"
+  },
+  {
+    "date": "2026-12-29 18:30",
+    "ts_utc": "2026-12-29T17:30:46.754884+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "How We Baked a Hundred Loaves Without an Oven"
   }
 ]
