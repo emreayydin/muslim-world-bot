@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-07-14 12:23",
-    "ts_utc": "2026-07-14T12:23:53.062892+00:00",
-    "kind": "short",
-    "category": "hadith",
-    "title": "The Prophet Told Us Exactly How Allah Treats Mercy"
-  },
-  {
     "date": "2026-08-05 19:15",
     "ts_utc": "2026-08-05T19:15:54.043709+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "The Coin My Mother Would Never Spend"
+  },
+  {
+    "date": "2026-12-29 12:30",
+    "ts_utc": "2026-12-29T11:30:20.418770+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "My Mother Asked Me Three Times Before Breakfast"
   }
 ]
