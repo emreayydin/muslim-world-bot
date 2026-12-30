@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-08-06 04:57",
-    "ts_utc": "2026-08-06T04:57:24.450110+00:00",
-    "kind": "short",
-    "category": "prophet_story",
-    "title": "Ayyub Lost Everything — His Response Will Move You"
-  },
-  {
     "date": "2026-08-06 08:16",
     "ts_utc": "2026-08-06T08:16:06.567790+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "In This Town, Everybody Charged for Deliveries… Except Me 📦"
+  },
+  {
+    "date": "2026-12-30 18:30",
+    "ts_utc": "2026-12-30T17:30:23.947166+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "She Sent Back All Three Bowls of Soup"
   }
 ]
