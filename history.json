@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-08-05 22:50",
-    "ts_utc": "2026-08-05T22:50:20.603588+00:00",
-    "kind": "short",
-    "category": "dua",
-    "title": "The Dua That Gives You Strength When You Feel Weak"
-  },
-  {
     "date": "2026-08-06 04:57",
     "ts_utc": "2026-08-06T04:57:24.450110+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "How We Baked a Hundred Loaves Without an Oven"
+  },
+  {
+    "date": "2026-12-30 12:30",
+    "ts_utc": "2026-12-30T11:30:32.306000+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "In This Town, Everybody Charged for Deliveries… Except Me 📦"
   }
 ]
