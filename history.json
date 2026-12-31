@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-08-06 11:58",
-    "ts_utc": "2026-08-06T11:58:51.985184+00:00",
-    "kind": "short",
-    "category": "islamic_story",
-    "title": "Umar Found a Hungry Woman at Night — What He Did Next"
-  },
-  {
     "date": "2026-08-06 23:51",
     "ts_utc": "2026-08-06T23:51:04.217248+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "He Offered Me a Coin for Every Insult"
+  },
+  {
+    "date": "2026-12-31 18:30",
+    "ts_utc": "2026-12-31T17:30:56.837374+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "Why I Paid for Bread and Left It Behind"
   }
 ]
