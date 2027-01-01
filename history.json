@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-08-06 23:51",
-    "ts_utc": "2026-08-06T23:51:04.217248+00:00",
-    "kind": "short",
-    "category": "hadith",
-    "title": "The Prophet Said This About Every Single Muslim's Bond"
-  },
-  {
     "date": "2026-08-07 05:29",
     "ts_utc": "2026-08-07T05:29:25.312225+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "Why I Paid for Bread and Left It Behind"
+  },
+  {
+    "date": "2027-01-01 16:17",
+    "ts_utc": "2027-01-01T15:17:44.465842+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "My Brother Got the Only Place in the Workshop"
   }
 ]
