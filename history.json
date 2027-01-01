@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-08-07 05:29",
-    "ts_utc": "2026-08-07T05:29:25.312225+00:00",
-    "kind": "short",
-    "category": "akhlaq",
-    "title": "Your Tongue Can Build or Destroy — Choose Wisely"
-  },
-  {
     "date": "2026-08-07 08:47",
     "ts_utc": "2026-08-07T08:47:52.075904+00:00",
     "kind": "short",
@@ -3498,5 +3491,12 @@
     "kind": "short",
     "category": "v3",
     "title": "My Brother Got the Only Place in the Workshop"
+  },
+  {
+    "date": "2027-01-01 19:25",
+    "ts_utc": "2027-01-01T18:25:34.383615+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "In This Town, Everybody Yelled First and Helped Later… Except Me 🦶"
   }
 ]
