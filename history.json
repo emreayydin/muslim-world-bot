@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-08-07 08:47",
-    "ts_utc": "2026-08-07T08:47:52.075904+00:00",
-    "kind": "short",
-    "category": "prophet_story",
-    "title": "Yunus Called Out From Darkness — And Allah Answered"
-  },
-  {
-    "date": "2026-08-07 12:40",
-    "ts_utc": "2026-08-07T12:40:57.397136+00:00",
-    "kind": "short",
-    "category": "islamic_story",
-    "title": "Khalid ibn Walid Gave Up His Greatest Title for Allah"
-  },
-  {
     "date": "2026-08-07 16:43",
     "ts_utc": "2026-08-07T16:43:22.656979+00:00",
     "kind": "short",
@@ -3498,5 +3484,19 @@
     "kind": "short",
     "category": "v3",
     "title": "In This Town, Everybody Yelled First and Helped Later… Except Me 🦶"
+  },
+  {
+    "date": "2027-01-02 18:30",
+    "ts_utc": "2027-01-02T17:30:00+00:00",
+    "kind": "short",
+    "category": "roblox",
+    "title": "Every Grudge Turns To Stone… And You Have To Carry It 🪨"
+  },
+  {
+    "date": "2027-01-02 12:30",
+    "ts_utc": "2027-01-02T11:30:31.639283+00:00",
+    "kind": "short",
+    "category": "v3",
+    "title": "We Could See Home. Grandpa Turned Back."
   }
 ]
